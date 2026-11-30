@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- SEO (Serch Engine Optmizer) -->
+    <!-- SEO (Search Engine Optimization) -->
     <meta name="description" content="Catálogo de filmes utilizando tecnologia HTML e CSS para organizar os dados dos filmes em uma tabela.">
     <title>Catálogo de filmes</title>
 
@@ -12,18 +12,109 @@
 <body>
     
     <!-- Cabeçalho -->
-    <header>
-
+    <header class="header">
+        <div class="header__container">
+            <h1 class="header__title">Catálogo de filmes</h1>
+            <h2 class="header__subtitle">Acompanhe os filmes em nosso catálogo</h2>
+        </div>
     </header>
 
     <!-- Conteúdo Principal -->
-    <main>
+    <main class="main" aria-label="Conteúdo principal do catálogo de filmes">
+        <section class="catalog" aria-label="Tabela de filmes e lançamentos">
+            <table class="catalog__table">
+                <caption class="catalog__caption">FILMES</caption>
 
+                <thead class="catalog__head">
+                    <tr class="catalog__row">
+                        <th scope="col" class="catalog__header">Cartaz</th>
+                        <th scope="col" class="catalog__header">Sinopse </th>
+                        <th scope="col" class="catalog__header">Trailer</th>
+                        <th scope="col" class="catalog__header">Atores</th>
+                        <th scope="col" class="catalog__header">Data de lançamento</th>
+                        <th scope="col" class="catalog__header">Período em cartaz</th>
+                        <th scope="col" class="catalog__header">Áudio</th>
+                    </tr>
+                </thead>
+
+                <tbody class="catalog__body">
+                    <!-- Filme 1: Obsessão (2026) -->
+                    <tr class="catalog__row">
+                        <td class="catalog__cell">
+                            <img src="./src/img/cartaz/obsessao.png" alt="Cartaz do filme Obsessão" class="catalog__poster">
+                        </td>
+                        <td class="catalog__cell">
+                            <p class="catalog__synopsis">
+                                Sem grandes pretensões, um romântico incurável compra um brinquedo que promete realizar desejos únicos. Ele quebra o artefato misterioso enquanto pede para conquistar a crush e consegue exatamente o que desejava, mas descobre que a consequência é sinistra.
+                            </p>
+                            <audio controls class="catalog__audio" aria-label="Narração em áudio da sinopse do filme Obsessão">
+                                <source src="./src/audio/obsessao.mp3" type="audio/mpeg">
+                                Seu navegador não suporta o elemento de áudio.
+                            </audio>
+                        </td>
+                        <td class="catalog__cell">
+                            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="catalog__link" aria-label="Assistir ao trailer oficial do filme Obsessão">Assistir Trailer</a>
+                        </td>
+                        <td class="catalog__cell">Michael Johnston, Inde Navarrette, Cooper Tomlinson, Andy Richter</td>
+                        <td class="catalog__cell">15/05/2026</td>
+                        <td class="catalog__cell">15/05/2026 a 30/06/2026</td>
+                    </tr>
+
+                    <!-- Filme 2: Atividade Paranormal (2009) -->
+                    <tr class="catalog__row">
+                        <td class="catalog__cell">
+                            <img src="./src/img/cartaz/atividade_paranormal.png" alt="Cartaz do filme Atividade Paranormal" class="catalog__poster">
+                        </td>
+                        <td class="catalog__cell">
+                            <p class="catalog__synopsis">
+                                Desde criança Katie ouve ruídos estranhos, sussurros e sente sensações inesperadas. Já adulta, ela mora com seu namorado Micah, que resolve usar uma câmera para gravar tudo o que acontece enquanto eles dormem e vivem dentro da casa, revelando uma experiência assustadora.
+                            </p>
+                            <audio controls class="catalog__audio" aria-label="Narração em áudio da sinopse do filme Atividade Paranormal">
+                                <source src="./src/audio/atividade_paranormal.mp3" type="audio/mpeg">
+                                Seu navegador não suporta o elemento de áudio.
+                            </audio>
+                        </td>
+                        <td class="catalog__cell">
+                            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="catalog__link" aria-label="Assistir ao trailer oficial do filme Atividade Paranormal">Assistir Trailer</a>
+                        </td>
+                        <td class="catalog__cell">Katie Featherston, Micah Sloat, Mark Fredrichs</td>
+                        <td class="catalog__cell">25/09/2009</td>
+                        <td class="catalog__cell">25/09/2009 a 15/11/2009</td>
+                    </tr>
+
+                    <!-- Filme 3: Corra! (2017) -->
+                    <tr class="catalog__row">
+                        <td class="catalog__cell">
+                            <img src="./src/img/cartaz/corra.png" alt="Cartaz do filme Corra!" class="catalog__poster">
+                        </td>
+                        <td class="catalog__cell">
+                            <p class="catalog__synopsis">
+                                Chris é convidado por sua namorada Rose para passar um fim de semana no interior com os pais dela. A princípio, ele acha o comportamento excessivamente agradável uma tentativa nervosa de lidar com o relacionamento inter-racial, mas descobertas perturbadoras revelam uma verdade inimaginável.
+                            </p>
+                            <audio controls class="catalog__audio" aria-label="Narração em áudio da sinopse do filme Corra!">
+                                <source src="./src/audio/corra.mp3" type="audio/mpeg">
+                                Seu navegador não suporta o elemento de áudio.
+                            </audio>
+                        </td>
+                        <td class="catalog__cell">
+                            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="catalog__link" aria-label="Assistir ao trailer oficial do filme Corra!">Assistir Trailer</a>
+                        </td>
+                        <td class="catalog__cell">Daniel Kaluuya, Allison Williams, Catherine Keener, Bradley Whitford</td>
+                        <td class="catalog__cell">24/02/2017</td>
+                        <td class="catalog__cell">24/02/2017 a 20/04/2017</td>
+                    </tr>
+
+                    <!-- +1 Lançamento: -->
+                    <tr >
+                    </tr>
+                </tbody>
+            </table>
+        </section>
     </main>
 
     <!-- Rodapé -->
-    <footer>
-
+    <footer class="footer">
+        <p class="footer__text">Catálogo de Filmes — Dados consultados no <a href="https://www.themoviedb.org/" target="_blank" rel="noopener noreferrer">TMDB</a>.</p>
     </footer>
 
 </body>
