@@ -10,18 +10,18 @@
 </head>
 <body>
     <!-- Cabeçalho -->
-    <header class="header">
+    <header class="header" aria-labelledby="header-title">
         <div class="header__container">
-            <h1 class="header__title">Catálogo de filmes</h1>
+            <h1 id="header-title" class="header__title">Catálogo de filmes</h1>
             <h2 class="header__subtitle">Acompanhe os filmes em nosso catálogo</h2>
         </div>
     </header>
 
     <!-- Conteúdo Principal -->
     <main class="main" aria-label="Conteúdo principal do catálogo de filmes">
-        <section class="catalog" aria-label="Tabela de filmes e lançamentos">
-            <table class="catalog__table">
-                <caption class="catalog__caption">FILMES</caption>
+        <section class="catalog" aria-labelledby="caption-filmes">
+            <table class="catalog__table" aria-labelledby="caption-filmes">
+                <caption id="caption-filmes" class="catalog__caption">FILMES</caption>
                 <thead class="catalog__head">
                     <tr class="catalog__row">
                         <th scope="col" class="catalog__header">Cartaz</th>
@@ -45,7 +45,7 @@
                             </p>
                         </td>
                         <td class="catalog__cell">
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/OYueQyeNgOk?si=an_plFvus9IidQTM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <iframe width="560" height="315" src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         </td>
                         <td class="catalog__cell">Michael Johnston, Inde Navarrette, Cooper Tomlinson, Andy Richter</td>
                         <td class="catalog__cell">15/05/2026</td>
@@ -68,7 +68,7 @@
                             </p>
                         </td>
                         <td class="catalog__cell">
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/aXp6eO0ZrKM?si=RLKXGynW3tTmTuiI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <iframe width="560" height="315" src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         </td>
                         <td class="catalog__cell">Katie Featherston, Micah Sloat, Mark Fredrichs</td>
                         <td class="catalog__cell">25/09/2009</td>
@@ -76,7 +76,6 @@
                         <td class="catalog__cell">
                             <audio controls class="catalog__audio" aria-label="Narração em áudio da sinopse do filme Atividade Paranormal">
                                 <source src="./src/audio/Sinopse_ATIVIDADE_PARANORMAL.mp3" type="audio/mpeg">
-                                
                             </audio>
                         </td>
                     </tr>
@@ -92,7 +91,7 @@
                             </p>
                         </td>
                         <td class="catalog__cell">
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/mDGV5UucTu8?si=9vN92ezw72TC8eVu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <iframe width="560" height="315" src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         </td>
                         <td class="catalog__cell">Daniel Kaluuya, Allison Williams, Catherine Keener, Bradley Whitford</td>
                         <td class="catalog__cell">24/02/2017</td>
@@ -103,15 +102,14 @@
                             </audio>
                         </td>
                     </tr>
-
                 </tbody>
             </table>
         </section>
 
         <!-- Seção de Lançamento -->
-        <section class="catalog_lança" aria-label="Lançamento">
-            <table class="catalog__table--lança">
-                <caption class="catalog__caption--lança">LANÇAMENTO</caption>
+        <section class="catalog_lança" aria-labelledby="caption-lancamento">
+            <table class="catalog__table--lança" aria-labelledby="caption-lancamento">
+                <caption id="caption-lancamento" class="catalog__caption--lança">LANÇAMENTO</caption>
                 <thead class="catalog__head--lança">
                     <tr class="catalog__row--lança">
                         <th scope="col" class="catalog__header--lança">Cartaz</th>
@@ -124,7 +122,6 @@
                     </tr>
                 </thead>
                 <tbody class="catalog__body--lança">
-                    
                     <tr class="catalog__row--lança">
                         <td class="catalog__cell--lança">
                             <img src="./src/img/cartaz/pinoquio.png" alt="Cartaz do filme Corra!" class="catalog__poster">
@@ -133,9 +130,9 @@
                             <p class="catalog__synopsis--lança">
                                 O boneco de madeira Pinóquio é trazido à vida por forças macabras. Distante da inocência original, sua jornada para se tornar um menino de verdade é marcada por violência e vingança. À medida que Pinóquio persegue brutalmente aqueles que cruzam seu caminho, antigos laços familiares são distorcidos em horrores impensáveis.
                             </p>
-                             </td>
+                        </td>
                         <td class="catalog__cell--lança">
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/ZrLptw0a3zM?si=kj94WnZ3H3lRdHnb" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <iframe width="560" height="315" src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         </td>
                         <td class="catalog__cell--lança">Jude Evan Lloyd, Cameron Bell, Richard Brake</td>
                         <td class="catalog__cell--lança">12/11/2026</td>
@@ -143,14 +140,12 @@
                         <td class="catalog__cell--lança">
                             <audio controls class="catalog__audio" aria-label="Narração em áudio da sinopse do filme Corra!">
                                 <source src="./src/audio/Sinopse_CORRA.mp3" type="audio/mpeg">
-                    
                             </audio>
                         </td>
                     </tr>
                 </tbody>
-            </table> 
+            </table>
         </section>
-
     </main>
 
     <!-- Rodapé -->
