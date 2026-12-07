@@ -1,0 +1,23 @@
+:root {
+    /* Cores principais */
+    --color-primary: #1E3A8A;
+    --color-accent: #c79d33;
+    --color-accent-light: #fff1d0;
+
+    /* Cores neutras e superfícies */
+    --color-bg: #f4f6f9;
+    --color-surface: #ffffff;
+    --color-text: #333333;
+    --color-link: #93C5FD;
+
+    /* Tipografia */
+    --font-family-base: Arial, Helvetica, sans-serif;
+    --font-size-title: 2rem;
+    --font-size-subtitle: 1rem;
+    --font-size-caption: 14px;
+
+    /* Bordas e layout */
+    --border-radius-card: 8px;
+    --border-radius-media: 4px;
+    --container-max-width: 1400px;
+}
