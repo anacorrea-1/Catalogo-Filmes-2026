@@ -37,9 +37,9 @@ body {
 .catalog {
     background-color: #fff;
     border-radius: 8px;
-    margin-bottom: 30px; 
-}
+    margin-bottom: 30px;
 
+}
 
 /* Tabela */
 .catalog__table {
@@ -56,7 +56,6 @@ body {
     text-align: center;
 }
 
-
 .catalog__header {
     background-color: #1E3A8A;
     color: #fff;
@@ -64,20 +63,19 @@ body {
     text-align: center;
 }
 
-
 .catalog__cell {
     padding: 8px;
     height: 200px;
     text-align: center;
 }
 
-
-/* Elementos internos*/
+/* Elementos internos */
 .catalog__poster {
     width: 150px;
     height: auto;
     border-radius: 4px;
     display: block;
+    margin: 0 auto;
 }
 
 .catalog__synopsis {
@@ -88,32 +86,30 @@ body {
 
 .catalog__cell iframe {
     width: 280px;
-    height: 158px; 
+    height: 158px;
     border-radius: 4px;
     display: block;
+    margin: 0 auto;
 }
 
 .catalog__audio {
     width: 220px;
 }
 
-/* Lançamento */
-
-.catalog__lança {
+/* Lançamento (Modificadores BEM) */
+.catalog--lancamento {
     background-color: #fff;
     border-radius: 8px;
     margin-bottom: 30px;
 }
 
-
-/* Tabela */
-.catalog__table--lança {
+.catalog__table--lancamento {
     width: 100%;
     border-collapse: collapse;
     text-align: left;
 }
 
-.catalog__caption--lança {
+.catalog__caption--lancamento {
     font-size: 14px;
     font-weight: bold;
     color: #c79d33;
@@ -122,46 +118,18 @@ body {
     background-color: #fff;
 }
 
-
-.catalog__header--lança {
+.catalog__header--lancamento {
     background-color: #c79d33;
     color: #fff;
     padding: 12px 15px;
     text-align: center;
 }
 
-
-.catalog__cell--lança {
+.catalog__cell--lancamento {
     padding: 8px;
     height: 200px;
     text-align: center;
     background-color: #fff1d0;
-}
-
-
-/* Elementos internos*/
-.catalog__poster--lança {
-    width: 150px;
-    height: auto;
-    border-radius: 4px;
-    display: block;
-}
-
-.catalog__synopsis--lança {
-    min-width: 250px;
-    max-width: 350px;
-    text-align: justify;
-}
-
-.catalog__cell--lança iframe {
-    width: 280px;
-    height: 158px; 
-    border-radius: 4px;
-    display: block;
-}
-
-.catalog__audio--lança {
-    width: 220px;
 }
 
 /* Rodapé */
