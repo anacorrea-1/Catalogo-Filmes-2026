@@ -1,3 +1,4 @@
+@import url(./design_system.css);
 * {
     box-sizing: border-box;
     padding: 0;
@@ -5,40 +6,39 @@
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f4f6f9;
-    color: #333;
+    font-family: var(--font-family-base);
+    background-color: var(--color-bg);
+    color: var(--color-text);
 }
 
 /* Cabeçalho */
 .header {
-    background-color: #1E3A8A;
-    color: #fff;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
     padding: 20px 10px;
     text-align: center;
 }
 
 .header__title {
-    font-size: 2rem;
+    font-size: var(--font-size-title);
     margin-bottom: 5px;
 }
 
 .header__subtitle {
-    font-size: 1rem;
+    font-size: var(--font-size-subtitle);
     font-weight: normal;
 }
 
 .main {
     padding: 20px;
-    max-width: 1400px;
+    max-width: var(--container-max-width);
     margin: 0 auto;
 }
 
 .catalog {
-    background-color: #fff;
-    border-radius: 8px;
+    background-color: var(--color-surface);
+    border-radius: var(--border-radius-card);
     margin-bottom: 30px;
-
 }
 
 /* Tabela */
@@ -49,16 +49,16 @@ body {
 }
 
 .catalog__caption {
-    font-size: 14px;
+    font-size: var(--font-size-caption);
     font-weight: bold;
-    color: #1E3A8A;
+    color: var(--color-primary);
     padding: 15px;
     text-align: center;
 }
 
 .catalog__header {
-    background-color: #1E3A8A;
-    color: #fff;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
     padding: 12px 15px;
     text-align: center;
 }
@@ -73,7 +73,7 @@ body {
 .catalog__poster {
     width: 150px;
     height: auto;
-    border-radius: 4px;
+    border-radius: var(--border-radius-media);
     display: block;
     margin: 0 auto;
 }
@@ -87,7 +87,7 @@ body {
 .catalog__cell iframe {
     width: 280px;
     height: 158px;
-    border-radius: 4px;
+    border-radius: var(--border-radius-media);
     display: block;
     margin: 0 auto;
 }
@@ -98,8 +98,8 @@ body {
 
 /* Lançamento (Modificadores BEM) */
 .catalog--lancamento {
-    background-color: #fff;
-    border-radius: 8px;
+    background-color: var(--color-surface);
+    border-radius: var(--border-radius-card);
     margin-bottom: 30px;
 }
 
@@ -110,17 +110,17 @@ body {
 }
 
 .catalog__caption--lancamento {
-    font-size: 14px;
+    font-size: var(--font-size-caption);
     font-weight: bold;
-    color: #c79d33;
+    color: var(--color-accent);
     padding: 15px;
     text-align: center;
-    background-color: #fff;
+    background-color: var(--color-surface);
 }
 
 .catalog__header--lancamento {
-    background-color: #c79d33;
-    color: #fff;
+    background-color: var(--color-accent);
+    color: var(--color-surface);
     padding: 12px 15px;
     text-align: center;
 }
@@ -129,20 +129,20 @@ body {
     padding: 8px;
     height: 200px;
     text-align: center;
-    background-color: #fff1d0;
+    background-color: var(--color-accent-light);
 }
 
 /* Rodapé */
 .footer {
-    background-color: #1E3A8A;
-    color: #fff;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
     text-align: center;
     padding: 15px;
     margin-top: 30px;
 }
 
 .footer a {
-    color: #93C5FD;
+    color: var(--color-link);
     font-weight: bold;
 }
 
