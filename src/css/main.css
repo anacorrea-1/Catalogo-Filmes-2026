@@ -34,8 +34,150 @@ body {
     margin: 0 auto;
 }
 
-.catalog { 
+.catalog {
     background-color: #fff;
     border-radius: 8px;
+    margin-bottom: 30px; 
+}
+
+
+/* Tabela */
+.catalog__table {
     width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.catalog__caption {
+    font-size: 14px;
+    font-weight: bold;
+    color: #1E3A8A;
+    padding: 15px;
+    text-align: center;
+}
+
+
+.catalog__header {
+    background-color: #1E3A8A;
+    color: #fff;
+    padding: 12px 15px;
+    text-align: center;
+}
+
+
+.catalog__cell {
+    padding: 8px;
+    height: 200px;
+    text-align: center;
+}
+
+
+/* Elementos internos*/
+.catalog__poster {
+    width: 150px;
+    height: auto;
+    border-radius: 4px;
+    display: block;
+}
+
+.catalog__synopsis {
+    min-width: 250px;
+    max-width: 350px;
+    text-align: justify;
+}
+
+.catalog__cell iframe {
+    width: 280px;
+    height: 158px; 
+    border-radius: 4px;
+    display: block;
+}
+
+.catalog__audio {
+    width: 220px;
+}
+
+/* Lançamento */
+
+.catalog__lança {
+    background-color: #fff;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+
+/* Tabela */
+.catalog__table--lança {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.catalog__caption--lança {
+    font-size: 14px;
+    font-weight: bold;
+    color: #c79d33;
+    padding: 15px;
+    text-align: center;
+    background-color: #fff;
+}
+
+
+.catalog__header--lança {
+    background-color: #c79d33;
+    color: #fff;
+    padding: 12px 15px;
+    text-align: center;
+}
+
+
+.catalog__cell--lança {
+    padding: 8px;
+    height: 200px;
+    text-align: center;
+    background-color: #fff1d0;
+}
+
+
+/* Elementos internos*/
+.catalog__poster--lança {
+    width: 150px;
+    height: auto;
+    border-radius: 4px;
+    display: block;
+}
+
+.catalog__synopsis--lança {
+    min-width: 250px;
+    max-width: 350px;
+    text-align: justify;
+}
+
+.catalog__cell--lança iframe {
+    width: 280px;
+    height: 158px; 
+    border-radius: 4px;
+    display: block;
+}
+
+.catalog__audio--lança {
+    width: 220px;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #1E3A8A;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.footer a {
+    color: #93C5FD;
+    font-weight: bold;
+}
+
+.footer a:hover {
+    text-decoration: underline;
 }
