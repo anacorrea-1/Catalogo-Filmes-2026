@@ -69,3 +69,38 @@ Durante o desenvolvimento, priorizei padrões que melhoram tanto a indexação e
  ┣ 📜 index.html
  ┣ 📜 package.json
  ┗ 📜 README.md
+```
+
+---
+
+## 🚀 Como Executar Localmente
+
+Siga os passos abaixo para rodar o projeto na sua máquina:
+
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/anacorrea-1/Catalogo-Filmes-2026.git](https://github.com/anacorrea-1/Catalogo-Filmes-2026.git)
+   ```
+
+2. **Acesse a pasta do projeto:**
+   ```bash
+   cd Catalogo-Filmes-2026
+   ```
+
+3. **Abra no Visual Studio Code e instale a extensão Live Server:**
+   * Abra a pasta do projeto no **VS Code**.
+   * No menu lateral esquerdo, clique no ícone de **Extensões** (ou pressione `Ctrl + Shift + X`).
+   * Pesquise por **Live Server** (publicada por *Ritwick Dey*) e clique em **Install**.
+
+4. **Execute no navegador:**
+   * No explorador de arquivos do VS Code, clique com o botão direito sobre o arquivo `index.html` e selecione **"Open with Live Server"** (ou clique em **"Go Live"** no canto inferior direito).
+   * O projeto abrirá automaticamente no seu navegador padrão.
+
+---
+
+## 📬 Contato
+
+Estou aberta a oportunidades de estágio e posições júnior em desenvolvimento web. Vamos nos conectar!
+
+* **LinkedIn:** [Ana Corrêa](https://www.linkedin.com/in/anaclaracorreaoliveira/)
+* **GitHub:** [@anacorrea-1](https://github.com/anacorrea-1)
