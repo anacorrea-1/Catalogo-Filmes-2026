@@ -1,25 +1,28 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- SEO (Search Engine Optimization) -->
-    <meta name="description" content="Catálogo de filmes utilizando tecnologia HTML e CSS para organizar os dados dos filmes em uma tabela.">
-    <title>Catálogo de filmes</title>
+    <meta name="description"
+        content="Catálogo de filmes utilizando tecnologia HTML e CSS para organizar os dados dos filmes em uma tabela.">
+    <title>Catálogo de Filmes</title>
     <link rel="stylesheet" href="./src/css/main.css">
 </head>
+
 <body>
     <!-- Cabeçalho -->
     <header class="header" aria-labelledby="header-title">
         <div class="header__container">
-            <h1 id="header-title" class="header__title">Catálogo de filmes</h1>
+            <h1 id="header-title" class="header__title">Catálogo de Filmes</h1>
             <h2 class="header__subtitle">Acompanhe os filmes em nosso catálogo</h2>
         </div>
     </header>
 
     <!-- Conteúdo Principal -->
     <main class="main" aria-label="Conteúdo principal do catálogo de filmes">
-        <section class="catalog" aria-labelledby="caption-filmes">
+        <section class="catalog" aria-label="Tabela de filmes em cartaz">
             <table class="catalog__table" aria-labelledby="caption-filmes">
                 <caption id="caption-filmes" class="catalog__caption">FILMES</caption>
                 <thead class="catalog__head">
@@ -37,21 +40,30 @@
                     <!-- Filme 1: Obsessão (2026) -->
                     <tr class="catalog__row">
                         <td class="catalog__cell">
-                            <img src="./src/img/cartaz/obsessao.png" alt="Cartaz do filme Obsessão" class="catalog__poster">
+                            <img src="./src/img/cartaz/OBSESSAO.png" alt="Cartaz do filme Obsessão"
+                                class="catalog__poster">
                         </td>
                         <td class="catalog__cell">
                             <p class="catalog__synopsis">
-                                Sem grandes pretensões, um romântico incurável compra um brinquedo que promete realizar desejos únicos. Ele quebra o artefato misterioso enquanto pede para conquistar a crush e consegue exatamente o que desejava, mas descobre que a consequência é sinistra.
+                                Sem grandes pretensões, um romântico incurável compra um brinquedo que promete realizar
+                                desejos únicos. Ele quebra o artefato misterioso enquanto pede para conquistar a crush e
+                                consegue exatamente o que desejava, mas descobre que a consequência é sinistra.
                             </p>
                         </td>
                         <td class="catalog__cell">
-                            <iframe width="560" height="315" src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <iframe width="560" height="315"
+                                src="https://www.youtube.com/embed/OYueQyeNgOk?si=an_plFvus9IidQTM"
+                                title="Trailer do filme Obsessão"
+                                aria-label="Player de vídeo com o trailer do filme Obsessão" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         </td>
                         <td class="catalog__cell">Michael Johnston, Inde Navarrette, Cooper Tomlinson, Andy Richter</td>
                         <td class="catalog__cell">15/05/2026</td>
                         <td class="catalog__cell">15/05/2026 a 30/06/2026</td>
                         <td class="catalog__cell">
-                            <audio controls class="catalog__audio" aria-label="Narração em áudio da sinopse do filme Obsessão">
+                            <audio controls class="catalog__audio"
+                                aria-label="Narração em áudio da sinopse do filme Obsessão">
                                 <source src="./src/audio/Sinopse_OBSESSAO.mp3" type="audio/mpeg">
                             </audio>
                         </td>
@@ -60,21 +72,31 @@
                     <!-- Filme 2: Atividade Paranormal (2009) -->
                     <tr class="catalog__row">
                         <td class="catalog__cell">
-                            <img src="./src/img/cartaz/atividade_paranormal.png" alt="Cartaz do filme Atividade Paranormal" class="catalog__poster">
+                            <img src="./src/img/cartaz/ATIVIDADE_PARANORMAL.png"
+                                alt="Cartaz do filme Atividade Paranormal" class="catalog__poster">
                         </td>
                         <td class="catalog__cell">
                             <p class="catalog__synopsis">
-                                Desde criança Katie ouve ruídos estranhos, sussurros e sente sensações inesperadas. Já adulta, ela mora com seu namorado Micah, que resolve usar uma câmera para gravar tudo o que acontece enquanto eles dormem e vivem dentro da casa, revelando uma experiência assustadora.
+                                Desde criança Katie ouve ruídos estranhos, sussurros e sente sensações inesperadas. Já
+                                adulta, ela mora com seu namorado Micah, que resolve usar uma câmera para gravar tudo o
+                                que acontece enquanto eles dormem e vivem dentro da casa, revelando uma experiência
+                                assustadora.
                             </p>
                         </td>
                         <td class="catalog__cell">
-                            <iframe width="560" height="315" src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <iframe width="560" height="315"
+                                src="https://www.youtube.com/embed/aXp6eO0ZrKM?si=RLKXGynW3tTmTuiI"
+                                title="Trailer do filme Atividade Paranormal"
+                                aria-label="Player de vídeo com o trailer do filme Atividade Paranormal" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         </td>
                         <td class="catalog__cell">Katie Featherston, Micah Sloat, Mark Fredrichs</td>
                         <td class="catalog__cell">25/09/2009</td>
                         <td class="catalog__cell">25/09/2009 a 15/11/2009</td>
                         <td class="catalog__cell">
-                            <audio controls class="catalog__audio" aria-label="Narração em áudio da sinopse do filme Atividade Paranormal">
+                            <audio controls class="catalog__audio"
+                                aria-label="Narração em áudio da sinopse do filme Atividade Paranormal">
                                 <source src="./src/audio/Sinopse_ATIVIDADE_PARANORMAL.mp3" type="audio/mpeg">
                             </audio>
                         </td>
@@ -87,17 +109,27 @@
                         </td>
                         <td class="catalog__cell">
                             <p class="catalog__synopsis">
-                                Chris é convidado por sua namorada Rose para passar um fim de semana no interior com os pais dela. A princípio, ele acha o comportamento excessivamente agradável uma tentativa nervosa de lidar com o relacionamento inter-racial, mas descobertas perturbadoras revelam uma verdade inimaginável.
+                                Chris é convidado por sua namorada Rose para passar um fim de semana no interior com os
+                                pais dela. A princípio, ele acha o comportamento excessivamente agradável uma tentativa
+                                nervosa de lidar com o relacionamento inter-racial, mas descobertas perturbadoras
+                                revelam uma verdade inimaginável.
                             </p>
                         </td>
                         <td class="catalog__cell">
-                            <iframe width="560" height="315" src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <iframe width="560" height="315"
+                                src="https://www.youtube.com/embed/mDGV5UucTu8?si=9vN92ezw72TC8eVu"
+                                title="Trailer do filme Corra!"
+                                aria-label="Player de vídeo com o trailer do filme Corra!" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         </td>
-                        <td class="catalog__cell">Daniel Kaluuya, Allison Williams, Catherine Keener, Bradley Whitford</td>
+                        <td class="catalog__cell">Daniel Kaluuya, Allison Williams, Catherine Keener, Bradley Whitford
+                        </td>
                         <td class="catalog__cell">24/02/2017</td>
                         <td class="catalog__cell">24/02/2017 a 20/04/2017</td>
                         <td class="catalog__cell">
-                            <audio controls class="catalog__audio" aria-label="Narração em áudio da sinopse do filme Corra!">
+                            <audio controls class="catalog__audio"
+                                aria-label="Narração em áudio da sinopse do filme Corra!">
                                 <source src="./src/audio/Sinopse_CORRA.mp3" type="audio/mpeg">
                             </audio>
                         </td>
@@ -107,39 +139,51 @@
         </section>
 
         <!-- Seção de Lançamento -->
-        <section class="catalog_lança" aria-labelledby="caption-lancamento">
-            <table class="catalog__table--lança" aria-labelledby="caption-lancamento">
-                <caption id="caption-lancamento" class="catalog__caption--lança">LANÇAMENTO</caption>
-                <thead class="catalog__head--lança">
-                    <tr class="catalog__row--lança">
-                        <th scope="col" class="catalog__header--lança">Cartaz</th>
-                        <th scope="col" class="catalog__header--lança">Sinopse</th>
-                        <th scope="col" class="catalog__header--lança">Trailer</th>
-                        <th scope="col" class="catalog__header--lança">Atores</th>
-                        <th scope="col" class="catalog__header--lança">Data de lançamento</th>
-                        <th scope="col" class="catalog__header--lança">Lançamento</th>
-                        <th scope="col" class="catalog__header--lança">Áudio</th>
+        <section class="catalog catalog--lancamento" aria-label="Tabela de próximo lançamento">
+            <table class="catalog__table catalog__table--lancamento" aria-labelledby="caption-lancamento">
+                <caption id="caption-lancamento" class="catalog__caption catalog__caption--lancamento">LANÇAMENTO
+                </caption>
+                <thead class="catalog__head catalog__head--lancamento">
+                    <tr class="catalog__row">
+                        <th scope="col" class="catalog__header catalog__header--lancamento">Cartaz</th>
+                        <th scope="col" class="catalog__header catalog__header--lancamento">Sinopse</th>
+                        <th scope="col" class="catalog__header catalog__header--lancamento">Trailer</th>
+                        <th scope="col" class="catalog__header catalog__header--lancamento">Atores</th>
+                        <th scope="col" class="catalog__header catalog__header--lancamento">Data de lançamento</th>
+                        <th scope="col" class="catalog__header catalog__header--lancamento">Lançamento</th>
+                        <th scope="col" class="catalog__header catalog__header--lancamento">Áudio</th>
                     </tr>
                 </thead>
-                <tbody class="catalog__body--lança">
-                    <tr class="catalog__row--lança">
-                        <td class="catalog__cell--lança">
-                            <img src="./src/img/cartaz/pinoquio.png" alt="Cartaz do filme Corra!" class="catalog__poster">
+                <tbody class="catalog__body">
+                    <tr class="catalog__row">
+                        <td class="catalog__cell catalog__cell--lancamento">
+                            <img src="./src/img/cartaz/pinoquio.png" alt="Cartaz do filme Pinóquio"
+                                class="catalog__poster">
                         </td>
-                        <td class="catalog__cell--lança">
-                            <p class="catalog__synopsis--lança">
-                                O boneco de madeira Pinóquio é trazido à vida por forças macabras. Distante da inocência original, sua jornada para se tornar um menino de verdade é marcada por violência e vingança. À medida que Pinóquio persegue brutalmente aqueles que cruzam seu caminho, antigos laços familiares são distorcidos em horrores impensáveis.
+                        <td class="catalog__cell catalog__cell--lancamento">
+                            <p class="catalog__synopsis">
+                                O boneco de madeira Pinóquio é trazido à vida por forças macabras. Distante da inocência
+                                original, sua jornada para se tornar um menino de verdade é marcada por violência e
+                                vingança. À medida que Pinóquio persegue brutalmente aqueles que cruzam seu caminho,
+                                antigos laços familiares são distorcidos em horrores impensáveis.
                             </p>
                         </td>
-                        <td class="catalog__cell--lança">
-                            <iframe width="560" height="315" src="https://youtube.com" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <td class="catalog__cell catalog__cell--lancamento">
+                            <iframe width="560" height="315"
+                                src="https://www.youtube.com/embed/ZrLptw0a3zM?si=kj94WnZ3H3lRdHnb"
+                                title="Trailer do filme Pinóquio"
+                                aria-label="Player de vídeo com o trailer do filme Pinóquio" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
                         </td>
-                        <td class="catalog__cell--lança">Jude Evan Lloyd, Cameron Bell, Richard Brake</td>
-                        <td class="catalog__cell--lança">12/11/2026</td>
-                        <td class="catalog__cell--lança">até janeiro de 2027</td>
-                        <td class="catalog__cell--lança">
-                            <audio controls class="catalog__audio" aria-label="Narração em áudio da sinopse do filme Corra!">
-                                <source src="./src/audio/Sinopse_CORRA.mp3" type="audio/mpeg">
+                        <td class="catalog__cell catalog__cell--lancamento">Jude Evan Lloyd, Cameron Bell, Richard Brake
+                        </td>
+                        <td class="catalog__cell catalog__cell--lancamento">12/11/2026</td>
+                        <td class="catalog__cell catalog__cell--lancamento">até janeiro de 2027</td>
+                        <td class="catalog__cell catalog__cell--lancamento">
+                            <audio controls class="catalog__audio"
+                                aria-label="Narração em áudio da sinopse do filme Pinóquio">
+                                <source src="./src/audio/Sinopse_PINOQUIO.mp3" type="audio/mpeg">
                             </audio>
                         </td>
                     </tr>
@@ -150,7 +194,9 @@
 
     <!-- Rodapé -->
     <footer class="footer">
-        <p class="footer__text">Catálogo de Filmes — Dados consultados no <a href="https://themoviedb.org" target="_blank" rel="noopener noreferrer">TMDB</a>.</p>
+        <p class="footer__text">Catálogo de Filmes — Dados consultados no <a href="https://www.themoviedb.org/"
+                target="_blank" rel="noopener noreferrer">TMDB</a>.</p>
     </footer>
 </body>
+
 </html>
