@@ -1,89 +1,71 @@
 # 🎬 Catálogo de Filmes 2026
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![Status](https://shields.io)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Acessibilidade](https://img.shields.io/badge/Acessibilidade-ARIA-005A9C?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Concluído-2EA44F?style=for-the-badge)
 
 ## 👨‍💻 Sobre o Projeto
 
-Este projeto foi desenvolvido como parte da minha jornada prática de aprendizado em desenvolvimento web front-end no curso de **Desenvolvimento de Sistemas**. 
+Este projeto foi desenvolvido como parte da minha jornada prática de aprendizado em desenvolvimento web front-end no curso de **Desenvolvimento de Sistemas**.
 
-Meu objetivo aqui foi ir além de uma página estática simples: busquei construir uma interface estruturada para organizar dados complexos e elementos multimídia de forma limpa, responsiva e acessível, aplicando na prática os padrões exigidos no mercado.
+Meu objetivo aqui foi construir uma interface clara, bem estruturada e acessível para exibir informações multimídia sobre filmes, aplicando na prática conceitos fundamentais de organização de código, semântica na web e estilização escalável.
 
 ---
 
 ## 📋 O que o Projeto Faz
 
-A aplicação apresenta uma curadoria dos principais lançamentos cinematográficos de novembro e dezembro de 2026 (*Godzilla Minus Zero*, *Ebenezer e os Fantasmas do Natal*, *Jogos Vorazes: Amanhecer na Colheita* e *Vingadores: Doutor Destino*), reunindo em um só lugar:
+A página apresenta um catálogo interativo de filmes dividido em duas seções principais: **Filmes** (*Obsessão*, *Atividade Paranormal* e *Corra!*) e **Lançamento** (*Pinóquio*), com dados consultados no **TMDB (The Movie Database)**.
 
-* **Cartazes ilustrativos** e **sinopses completas**.
-* **Elenco principal** organizado em listas estruturadas.
-* **Trailers** incorporados para visualização direta na página.
-* **Datas de estreia** e **período em cartaz**.
-* **Player de áudio nativo** com a narração da sinopse de cada produção.
+Para cada obra, o usuário encontra:
+* **Cartaz oficial** e **sinopse completa**.
+* **Trailer oficial** incorporado diretamente na tabela via player do YouTube.
+* **Elenco principal**, **data de lançamento** e **período em cartaz**.
+* **Player de áudio nativo** com a narração da sinopse de cada filme.
 
 ---
 
 ## 🛠️ Tecnologias e Tomada de Decisão
 
 * **HTML5**
-* **CSS3**
+* **CSS3** (com variáveis CSS e metodologia **BEM**)
 
-### Por que optei por HTML5 e CSS3 puros?
-Decidi construir este projeto **sem depender de frameworks ou bibliotecas externas**. Acredito que dominar os fundamentos nativos da web é essencial antes de abstrair código com ferramentas avançadas. Essa escolha técnica garante:
-1. **Domínio total da base:** Compreensão real de como o navegador renderiza tabelas, mídias e estilos.
-2. **Performance e leveza:** Carregamento instantâneo, sem arquivos de terceiros desnecessários.
-3. **Código limpo e manutenível:** Controle direto sobre a semântica e a estilização.
+### Por que escolhi construir com base nativa?
+Optei por desenvolver este projeto utilizando **HTML5 e CSS3 puros, sem frameworks ou bibliotecas externas**, porque acredito que um bom desenvolvedor precisa dominar os fundamentos da web antes de adotar ferramentas de abstração. Essa decisão técnica traz vantagens diretas:
 
----
-
-## ♿ Boas Práticas: HTML Semântico e Acessibilidade (`aria-label`)
-
-Durante o desenvolvimento, priorizei a qualidade estrutural do código pensando tanto em motores de busca (SEO) quanto na experiência de usuários que dependem de tecnologias assistivas:
-
-* **HTML Semântico:** Evitei o uso excessivo de `<div>` genéricas, empregando tags com significado real para o navegador — como cabeçalhos, seções temáticas, listas (`<ul>`, `<li>`), reprodutores nativos (`<audio>`) e tabelas estruturadas (`<table>`, `<thead>`, `<tbody>`, `<th>`, `<td>`) usadas exclusivamente para dados tabulares.
-* **Acessibilidade com `aria-label`:** Além de preencher os textos alternativos (`alt`) nas imagens dos cartazes, utilizei o atributo **`aria-label`** para dar contexto claro a leitores de tela. Isso permite que usuários com deficiência visual identifiquem facilmente a qual filme pertence cada player de narração em áudio e diferenciem as seções de *Filmes em destaque* e *Lançamento especial*.
+* **Domínio dos fundamentos:** Controle total sobre a estrutura do DOM, tabelas de dados, reprodução de mídia nativa e arquitetura de estilos.
+* **Código leve e performático:** Carregamento imediato no navegador, sem dependências ou scripts pesados de terceiros.
+* **Manutenibilidade:** Uso da metodologia **BEM (Block, Element, Modifier)** e variáveis CSS (`:root`), facilitando a leitura e futuras alterações visuais.
 
 ---
 
-## 📁 Estrutura de Pastas
+## ♿ Boas Práticas: HTML Semântico e `aria-label`
+
+Durante o desenvolvimento, priorizei padrões que melhoram tanto a indexação em buscadores (**SEO**) quanto a experiência de pessoas que utilizam tecnologias assistivas:
+
+* **HTML Semântico:** Estruturei o documento utilizando tags com significado real (`<header>`, `<main>`, `<section>`, `<footer>`) e empreguei elementos próprios de tabela (`<table>`, `<caption>`, `<thead>`, `<tbody>`, `<th scope="col">`, `<td>`) exclusivamente para organizar dados tabulares, evitando o uso genérico de `<div>`.
+* **Acessibilidade com `aria-label`:** Além de textos alternativos (`alt`) descritivos nos cartazes, apliquei o atributo **`aria-label`** nas seções principais, nos players de vídeo (`<iframe>`) e nos controles de áudio (`<audio>`). Isso garante que leitores de tela informem com precisão ao usuário a qual filme cada trailer ou narração pertence.
+
+---
+
+## 📁 Estrutura do Projeto
 
 ```text
-📦 catalogo-filmes-2026
- ┣ 📂 audios
- ┃ ┣ 📜 ebenezer.mp3
- ┃ ┣ 📜 godzilla.mp3
- ┃ ┣ 📜 jogos-vorazes.mp3
- ┃ ┗ 📜 vingadores.mp3
+📦 Catalogo-Filmes-2026
+ ┣ 📂 src
+ ┃ ┣ 📂 audio
+ ┃ ┃ ┣ 📜 Sinopse_ATIVIDADE_PARANORMAL.mp3
+ ┃ ┃ ┣ 📜 Sinopse_CORRA.mp3
+ ┃ ┃ ┣ 📜 Sinopse_OBSESSAO.mp3
+ ┃ ┃ ┗ 📜 Sinopse_PINOQUIO.mp3
+ ┃ ┣ 📂 css
+ ┃ ┃ ┗ 📜 main.css
+ ┃ ┗ 📂 img
+ ┃   ┗ 📂 cartaz
+ ┃     ┣ 📜 ATIVIDADE_PARANORMAL.png
+ ┃     ┣ 📜 corra.png
+ ┃     ┣ 📜 OBSESSAO.png
+ ┃     ┗ 📜 pinoquio.png
  ┣ 📜 index.html
- ┣ 📜 style.css
+ ┣ 📜 package.json
  ┗ 📜 README.md
-```
-
----
-
-## 🚀 Como Executar Localmente
-
-1. **Clone o repositório:**
-   ```bash
-   git clone https://github.com
-   ```
-
-2. **Acesse a pasta do projeto:**
-   ```bash
-   cd catalogo-filmes-2026
-   ```
-
-3. **Abra no navegador:**
-   * Dê um duplo clique no arquivo `index.html`, ou
-   * Abra a pasta no **VS Code**, clique com o botão direito em `index.html` e selecione **"Open with Live Server"**.
-
----
-
-## 📬 Contato
-
-Estou em busca de oportunidades para aplicar e expandir meus conhecimentos em desenvolvimento web. Vamos conversar!
-
-* **LinkedIn:** [Seu Nome](https://linkedin.com)
-* **GitHub:** [@seu-usuario](https://github.com)
-* **E-mail:** seu.email@exemplo.com
